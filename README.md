@@ -1,9 +1,9 @@
 # Reminders, Events, and Goals Tracker Application
 
-## 📌 Project Overview
+## Project Overview
 The **Reminders, Events, and Goals Tracker** is a JavaFX desktop application designed to help users organize their personal life. It provides a centralized interface to manage three distinct categories of tasks: **Reminders**, **Events**, and **Goals**. The application features a persistent storage system using text files, allowing users to save, group, and retrieve their data across sessions.
 
-## 🚀 Key Features
+## Key Features
 
 ### 1. Task Management
 The application supports three specific item types, each with unique attributes:
@@ -23,13 +23,13 @@ The application uses a file-based storage system to ensure data is preserved:
 * **Group Records**: Custom groups (e.g., `School.txt`, `Family.txt`) are created dynamically to store grouped items separately.
 * **Group Indices**: Files like `reminderGroups.txt` track the list of existing groups.
 
-## 🛠️ Technical Stack
+## Technical Stack
 * **Language**: Java
 * **GUI Framework**: JavaFX (FXML)
 * **Testing**: JUnit (for Unit Testing)
 * **IDE Support**: IntelliJ IDEA (suggested by `.iml` file)
 
-## 📂 Project Structure
+## Project Structure
 
 | File | Description |
 | :--- | :--- |
@@ -40,11 +40,11 @@ The application uses a file-based storage system to ensure data is preserved:
 | `Goal.java` | Model class for Goal objects. |
 | `ControllerTest.java` | Unit tests ensuring the integrity of getters and setters for the model classes. |
 
-## ✅ Testing
+## Testing
 The project includes a JUnit test suite, `ControllerTest.java`, which verifies the data integrity of the model classes.
 * **Tests Covered**: Constructor initialization, Getters, and Setters for Reminders, Events, and Goals.
 
-## 📖 How to Run
+## How to Run
 1.  Ensure you have the Java Development Kit (JDK) and JavaFX SDK installed.
 2.  Open the project in an IDE (like IntelliJ IDEA).
 3.  Navigate to `src/sample/Main.java`.
